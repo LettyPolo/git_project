@@ -1,4 +1,5 @@
-#num=int(input("Introduzca un número "))
+from funciones import *
+num=int(input("Introduzca un número "))
 num=7
 def primo(num):
     p=0
